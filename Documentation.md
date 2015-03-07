@@ -5,6 +5,7 @@ and [here](Development "wikilink") instead.
 -   [Quick usage tour](http://mypaint.intilinux.com/?page_id=3)
 -   [Official Manual](Documentation/Manual "wikilink") - describes MyPaint's user interface
 -   [Frequently Asked Questions](Documentation/FAQ "wikilink")
+- [[Keyboard shortcuts (quite old)|Shortcuts]]
 
 -   [Customize your brush](http://mypaint.intilinux.com/?page_id=173) ([Personalisez vos brosses](MyPaint/Custom your brush "wikilink"), traduction en français).
 -   [Concepts](Documentation/Concepts "wikilink") - understand how MyPaint actually works
