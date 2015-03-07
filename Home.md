@@ -1,6 +1,9 @@
 Welcome to the wiki of [MyPaint](http://mypaint.intilinux.com/), a free drawing application! MyPaint is a fast and easy open-source graphics application for digital painters. It lets you focus on the art instead of the program. You work on your canvas with minimum distractions, bringing up the interface only when you need it. To get the most of the program, you'll need a [graphic tablet](http://en.wikipedia.org/wiki/Graphic_tablet).
 
-* About
-* Documentation
-* Development
-* Links
+> [![About: Main Website](About.png)](http://mypaint.org)
+
+> ![Documentation: How to use MyPaint](Documentation.png)
+
+> ![Development: Want to contribute?](Development.png)
+
+> ![Links and Tutorials](Links_and_tutorials.png)
