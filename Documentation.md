@@ -3,9 +3,11 @@ look [here](Development/Documentation "wikilink")
 and [here](Development "wikilink") instead.
 
 - [Quick usage tour](http://mypaint.intilinux.com/?page_id=3)
-- [[User Manual v0.9.0]] - describes MyPaint's user interface
+- User docs for old releases:
+  - [[User Manual for version 0.9|User Manual v0.9.0]] (very old)
+  - [[Basic Usage Tutorial for version 0.7 or earlier|Basic Usage Tutorial v0.7]] (ancient, but translated: [[日本語|Basic Usage Tutorial v0.7 ja]], [[español|Basic Usage Tutorial v0.7 es]])
+  - [[Keyboard shortcuts|Shortcuts]]
 - [[Frequently Asked Questions|FAQ]]
-- [[Keyboard shortcuts (quite old)|Shortcuts]]
 
 - [Customize your brush](http://mypaint.intilinux.com/?page_id=173)
   - ([Personalisez vos brosses](MyPaint/Custom your brush "wikilink"), traduction en français).
