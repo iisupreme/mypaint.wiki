@@ -2,9 +2,6 @@ UPDATE: March 2015: this documentation is *woefully* out of date. It
 needs to be thoroughly weeded for the version in development (v1.2,
 currently in its 1.1.1-alpha phase).
 
-Frequently Asked Questions
-==========================
-
 ### Do I need a tablet to use Mypaint?
 
 No. You can use the mouse, but a graphics tablet is very highly recommended for drawing. Graphics tablets have much higher resolution than simpler input devices no matter that the make.
