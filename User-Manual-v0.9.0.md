@@ -1,3 +1,9 @@
+UPDATE: March 2015: this documentation is *woefully* out of date. It needs to be recreated for the new (v1.1) stable, and for the version in development (v1.2, currently in its 1.1.1-alpha phase).
+
+If you're lumbered with an old version of MyPaint, this might still be useful information.
+
+***
+
 This section is supposed to be a reference on what and how you can do things in MyPaint. It does not aim to teach you how to paint.
 
 **Current status:** In progress (January 2011, updated to v0.9.0).
