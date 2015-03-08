@@ -1,0 +1,1 @@
+This wiki's content is available under [Public Domain](https://creativecommons.org/licenses/publicdomain/).
