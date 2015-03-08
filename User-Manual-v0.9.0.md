@@ -1,12 +1,10 @@
-# User Manual (0.9.0)
-
 This section is supposed to be a reference on what and how you can do things in MyPaint. It does not aim to teach you how to paint.
 
 **Current status:** In progress (January 2011, updated to v0.9.0).
 
 See also: the [basic usage tutorial](http://mypaint.intilinux.com/?page_id=3).
 
-![Layout](User Manual v0.9.0 Layout.png)
+![Layout](User-Manual-v0.9.0-Layout.png)
 
 ## Files
 
@@ -25,7 +23,7 @@ See also: the [basic usage tutorial](http://mypaint.intilinux.com/?page_id=3).
 
 ### Change Canvas View
 
-![View menu](User Manual v0.9.0 View Menu.png)
+![View menu](User-Manual-v0.9.0-View-Menu.png)
 
 Besides the actions you find under the "View" menu, you can do the following to change the view of the canvas. These are currently hard-coded and cannot be changed without editing the source code.
 
@@ -38,7 +36,7 @@ Besides the actions you find under the "View" menu, you can do the following to 
 
 #### Tablet-based Canvas Manipulation
 
-![](User Manual v0.9.0 Preferences Buttons 01.png)
+![Pointer button prefs](User-Manual-v0.9.0-Preferences-Buttons-01.png)
 
 MyPaint (currently only the development version) has a menu (Edit\>Preferences\>Buttons) where you can adjust multiple mouse/pen-based functions for controlling the view of the canvas.
 
@@ -82,7 +80,7 @@ Brushes
 
 ### Brush Packs
 
-![Brush groups)(User Manual v0.9.0 Brushgroups.png)
+![Brush groups)(User-Manual-v0.9.0-Brushgroups.png)
 
 #### Install a Brush Package
 
@@ -108,7 +106,7 @@ You may want to move or copy the folder *.mypaint/brushes/* to a safe place befo
 
 ### The Brushes Menu
 
-![Brush menu](User Manual v0.9.0 Brush Menu.png)
+![Brush menu](User-Manual-v0.9.0-Brush-Menu.png)
 
 *Note that the shortcut keys are shown in Uppercase (better readability) but must be typed in Lowercase.*
 
@@ -152,13 +150,13 @@ You may want to move or copy the folder *.mypaint/brushes/* to a safe place befo
 -   **Toggle Colorize** (default shortcut k): Changes the brush's strokes to only affect hue and saturation.
     -   This shortcut will switch the property "colorize" between 0 (normal painting) and 1 (only affect hue and saturation)
 
-![Example of brush colorize in action](User Manual v0.9.0 Colorize.png)
+![Example of brush colorize in action](User-Manual-v0.9.0-Colorize.png)
 
 ### **Brush Settings...**
 
 This window contains all the parameters composing a brush: radius, opacity, size of the dabs comprising the stroke, etc.
 
-![Brush settings window](User Manual v0.9.0 Brush Settings.png)
+![Brush settings window](User-Manual-v0.9.0-Brush-Settings.png)
 
 Each setting is represented on a line with :
 
@@ -279,30 +277,30 @@ Color
 
 ### The Color Menu
 
-![Color menu](User Manual v0.9.0 Menu Color.png)
+![Color menu](User-Manual-v0.9.0-Menu-Color.png)
 
 -   **Color Triangle...** (shortcut: G): classic wheel + triangle color selection
 
-![Color triangle subwindow](User Manual v0.9.0 Color Triangle.png)
+![Color triangle subwindow](User-Manual-v0.9.0-Color-Triangle.png)
 
 -   **Color Ring**: displays the Color Changer Wheel (see Color Changer), same as using the shortcut V twice.
 
 -   **Color Changer** (shortcut: V & VV): displays the Color Changer, then if you press the shortcut again, displays the Color Changer Wheel
 
-![Color changer](User Manual v0.9.0 Color changer.png) ![Color changer (wheel)](User Manual v0.9.0 Color changer wheel.png)
+![Color changer](User-Manual-v0.9.0-Color-changer.png) ![Color changer (wheel)](User-Manual-v0.9.0-Color-changer-wheel.png)
 
 -   **Pick Color** (shortcut: R); enables the color picker (click on the screen on a color you want to use)
 
-![Color picker in action](User Manual v0.9.0 Color picker.png)
+![Color picker in action](User-Manual-v0.9.0-Color-picker.png)
 
 -   **Color History** (shortcut: X): switch between the last 5 *used* colors
     -   Every time you use a color *to paint*, this color is added to the left of the list, pushing the others colors to the right. The last color to the right of the list is forgotten.
 
-![Color history popup](User Manual v0.9.0 Color History.png)
+![Color history popup](User-Manual-v0.9.0-Color-History.png)
 
 -   **Color Sampler...** (shortcut: T)
 
-  ![Color Selector](User Manual v0.9.0 Color Selector.png) ![.. with harmonies](User Manual v0.9.0 Color Selector Harmonies.png)
+  ![Color Selector](User-Manual-v0.9.0-Color-Selector.png) ![.. with harmonies](User-Manual-v0.9.0-Color-Selector-Harmonies.png)
 
 -   The *Color Selector* is composed of a HSV wheel.
     -   The most external wheel is used to choose the Hue (the tint: red, yellow, green, cyan, blue, magenta).
@@ -325,7 +323,7 @@ Layers
 
 ### The Layers Menu
 
-![Layers menu](User Manual v0.9.0 Menu Layers.png)
+![Layers menu](User-Manual-v0.9.0-Menu-Layers.png)
 
 ### Layer Modes
 
@@ -341,4 +339,4 @@ Layer modes are a special function that allow you to apply one layer as a modifi
 
 -   Screen - (description pending)
 
-![Layer modes animation](User Manual v0.9.0 Layer Modes.gif)
+![Layer modes animation](User-Manual-v0.9.0-Layer-Modes.gif)
