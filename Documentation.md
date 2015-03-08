@@ -3,9 +3,10 @@ look [here](Development/Documentation "wikilink")
 and [here](Development "wikilink") instead.
 
 - [Quick usage tour](http://mypaint.intilinux.com/?page_id=3)
-- User docs for old releases:
+- User manuals and tutorials for old releases:
   - [[User Manual for version 0.9|User Manual v0.9.0]] (very old)
   - [[Basic Usage Tutorial for version 0.7 or earlier|Basic Usage Tutorial v0.7]] (ancient, but translated: [[日本語|Basic Usage Tutorial v0.7 ja]], [[español|Basic Usage Tutorial v0.7 es]])
+  - [[Personnalisez votre brosse (français, version v0.7)|Customize Your Brush v0.7 fr]]
   - [[Keyboard shortcuts|Shortcuts]]
 - [[Frequently Asked Questions|FAQ]]
 
