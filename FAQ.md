@@ -122,6 +122,10 @@ At the moment, the only way is to edit code. Open gui/brushselectionwindow.py an
 
 ### How can I make a cursor icon visible when using a tablet in a VM?
 
+In Windows, try turning on "Display pointer trails" in the Mouse settings, but turn the setting down to the shortest trail possible:
+
+[[FAQ-win7-vm-pointer-trails.png]]
+
 > **WARNING:** the answer below only applies to MyPaint version 1.1.0 and before, i.e. only with PyGTK versions of MyPaint.
 
 **The problem**: In my virtualbox (VM) with SuSE 12.2 and my Aiptek HyperPen 12000U tablet there is no cursor visible when using mypaint. With gimp everything is ok, but gimp is no replacement for mypaint.
@@ -188,4 +192,3 @@ Please select 4 at pressure for the tablet device Aiptek (not Aiptek Hyperpen XT
 [[FAQ-v1.1.0-GTK-Input-Device-dialog.jpg]]
 
 Happy painting!
-
