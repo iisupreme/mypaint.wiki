@@ -1,6 +1,3 @@
-If you are looking for code documentation,
-look [here](Development/Documentation "wikilink")
-and [here](Development "wikilink") instead.
 
 - [Quick usage tour](http://mypaint.intilinux.com/?page_id=3)
 - User manuals and tutorials for old releases:
@@ -8,15 +5,15 @@ and [here](Development "wikilink") instead.
   - [[Basic Usage Tutorial for version 0.7 or earlier|Basic Usage Tutorial v0.7]] (ancient, but translated: [[日本語|Basic Usage Tutorial v0.7 ja]], [[español|Basic Usage Tutorial v0.7 es]])
   - [Customize your brush (version 0.7 or earlier)](http://mypaint.intilinux.com/?page_id=173) (ancient, but translated: [[français|Customize Your Brush v0.7 fr]])
   - [[Keyboard shortcuts|Shortcuts]]
-- [[Concepts]] - understand how MyPaint's brush engine actually works
 
 - [[Frequently Asked Questions|FAQ]]
+- [[Compatible Hardware]] - Find if/how your tablet works with mypaint.
 
-- [[Compatible hardware]] - Find if/how your tablet works with mypaint.
+- [[Artistic Tutorials]]
 
-- [[Artistic Tutorials]](Artistic Tutorials "wikilink")
+- [[Concepts]] - learn how MyPaint's brush engine actually works
 
-- [[MyPaint Animation branches]]
+- [[Information for Developers|Development]] - want to contribute to the next release?
 
 External
 --------
