@@ -4,7 +4,7 @@ This section is supposed to be a reference on what and how you can do things in 
 
 See also: the [basic usage tutorial](http://mypaint.intilinux.com/?page_id=3).
 
-[[User Manual v0.9.0 Layout.png]]
+[[User-Manual-v0.9.0-Layout.png]]
 
 ## Files
 
