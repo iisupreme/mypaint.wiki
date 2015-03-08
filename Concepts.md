@@ -7,7 +7,7 @@ MyPaint has a very simple model of how painting works. This page is
 intended to describe that model and the concepts involved, so that users
 can understand it. If you are looking for implementation details or is
 interested in using the MyPaint brush engine in your own application,
-see [[Bushlib]].
+see [[Brushlib]].
 
 The following information may not be complete.
 
