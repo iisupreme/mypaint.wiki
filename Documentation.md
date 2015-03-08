@@ -6,13 +6,12 @@ and [here](Development "wikilink") instead.
 - User manuals and tutorials for old releases:
   - [[User Manual for version 0.9|User Manual v0.9.0]] (very old)
   - [[Basic Usage Tutorial for version 0.7 or earlier|Basic Usage Tutorial v0.7]] (ancient, but translated: [[日本語|Basic Usage Tutorial v0.7 ja]], [[español|Basic Usage Tutorial v0.7 es]])
-  - [[Personnalisez votre brosse (français, version v0.7)|Customize Your Brush v0.7 fr]]
+  - [Customize your brush (version 0.7 or earlier)](http://mypaint.intilinux.com/?page_id=173) (ancient, but translated: [[français|Customize Your Brush v0.7 fr]])
   - [[Keyboard shortcuts|Shortcuts]]
+- [[Concepts]] - understand how MyPaint's brush engine actually works
+
 - [[Frequently Asked Questions|FAQ]]
 
-- [Customize your brush](http://mypaint.intilinux.com/?page_id=173)
-  - ([Personalisez vos brosses](MyPaint/Custom your brush "wikilink"), traduction en français).
-- [[Concepts]] - understand how MyPaint actually works
 - [[Compatible hardware]] - Find if/how your tablet works with mypaint.
 
 - [[Artistic Tutorials]](Artistic Tutorials "wikilink")
