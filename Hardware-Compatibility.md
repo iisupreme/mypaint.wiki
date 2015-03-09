@@ -30,7 +30,8 @@ If you know how to work around a specific problem, please add that information h
 | Wacom | Intuos4 Medium | Windows 7 64 bit | 0.9.0 | OK
 | Wacom | Intuos4 Medium | Linux Mint 10 (Derived from Ubuntu) 64 bit | 0.9.0 | OK. Small issues in Linux, which are the fault of the Linux Wacom drivers, not MyPaint.
 | Wacom | Intuos4 Wireless | windows 7 64 bit | ? | OK
-| Wacom | Bamboo MTE-450A | Ubuntu 10.04 (64 bit) | 0.8.2+git 2010-09-23 | OK. Use the [https://launchpad.net/~doctormo/+archive/wacom-plus wacom-plus PPA] packages to get the touchring working.
+| Wacom | Intuos5 | Debian testing/unstable 2015-03-09 | 1.1.1-alpha.20150305+git.ba0649b | OK
+| Wacom | Bamboo MTE-450A | Ubuntu 10.04 (64 bit) | 0.8.2+git 2010-09-23 | OK. Use the [wacom-plus PPA](https://launchpad.net/~doctormo/+archive/wacom-plus) packages to get the touchring working.
 | Wacom | Bamboo Fun | Ubuntu 10.04 | ? | OK
 | Wacom | Bamboo Fun wide A6 | Windows 7 (32-bit) | 0.9.1 | OK. Using the latest driver [Multilingual cons524-6_int.exe] (http://www.wacom.eu/index2.asp?pid=29&lang=en)
 | Wacom | Bamboo Fun Pen & Touch Medium | Windows 7 (64-bit) | 1.0.0 | OK. Not at first, but after restarting MyPaint making sure I inserted my tablet *before* starting the program it worked great.
@@ -61,5 +62,4 @@ The table below lists the different Tablet PC models on which MyPaint has been t
 | Wacom | Cintiq 24HD | Windows7 64bit | 4GB | 1.0.0 | Partial | MyPaint working with no pressure, pressure OK for other apps
 | Wacom | Cintiq 12WX | Windows7 64bit | 8G | 1.0.0 | OK | MyPaint working with pressure using driver version 6.3.1w3
 | Fujitsu | Stylistic ST5112 | Windows 7 32 bit | 4 GB | 1.0.0 | OK | MyPaint working with pressure. Using Fujitsu Pen Driver as ISD Tablet driver from Wacom causes problems. |
-
 
