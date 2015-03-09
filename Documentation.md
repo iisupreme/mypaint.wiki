@@ -7,7 +7,7 @@
   - [[Keyboard shortcuts|Shortcuts]]
 
 - [[Frequently Asked Questions|FAQ]]
-- [[Compatible Hardware]] - Find if/how your tablet works with mypaint.
+- [[Hardware Compatibility]] - Find if/how your tablet works with mypaint.
 
 - [[Artistic Tutorials]]
 
