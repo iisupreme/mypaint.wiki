@@ -3,7 +3,7 @@
 A brief tutorial on how to make anthropomorphic line art.
 
 * [video](http://www.youtube.com/watch?v=N6XmnhTXd_0) 
-* [[Artistic-Tutorials-aa-jao-finished.jpg]]
+* [[Artistic-Tutorials-aa-jao-Finished.jpg]]
 * Justin Jao, February 2014
 
 ## Anthropomorphic Art - Colors
