@@ -6,4 +6,4 @@ Welcome to the wiki of [MyPaint](http://mypaint.org/), a free drawing applicatio
 
 [[Development.png]]  [[Want to contribute?|Development]]
 
-[[Links_and_tutorials.png]]  [[Links and Tutorials]]
+[[Links_and_tutorials.png]]  [[Links]] and [[Tutorials|Artistic Tutorials]]
