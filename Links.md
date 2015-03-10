@@ -3,8 +3,9 @@ Feel free to edit this page and add a link to your own MyPaint related content.
 
 ### Related resources
 
--   [Ora Tools](http://gitorious.org/openraster/) (meaning OpenRaster tools) allows to open/save OpenRaster (MyPaint working fileformat) with Gimp. - The name "OraTools" has apparently been replaced with "OpenRaster", probably due to OraTools being an Oracle tool.
--   The [deviantART MyPaint group](http://mypaint.deviantart.com/) is focused on sharing artwork made with MyPaint.
+- [Ora Tools](http://gitorious.org/openraster/) (meaning OpenRaster tools) allows to open/save OpenRaster (MyPaint working fileformat) with Gimp. - The name "OraTools" has apparently been replaced with "OpenRaster", probably due to OraTools being an Oracle tool.
+- The [deviantART MyPaint group](http://mypaint.deviantart.com/) is focused on sharing artwork made with MyPaint.
+- Tumblr showcase blog: [Made with MyPaint](http://made-with-mypaint.tumblr.com/)
 
 ## Configurations
 
