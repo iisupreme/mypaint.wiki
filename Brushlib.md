@@ -22,7 +22,7 @@ Currently there are two "weak" dependencies to worry about:
 
 You instantiate the Brush class ([brush.hpp](http://gitorious.org/mypaint/mypaint/blobs/v1.0.0/brushlib/brush.hpp)) and load the brush settings. Then you call stroke\_to(), which will call draw\_dab() on your surface:
 
-[[Development-Brushlib-concept.png]]
+[[Brushlib-concept.png]]
 
 ### Loading brush settings
 
@@ -63,21 +63,21 @@ The dab shape (also called "mask") is specified by:
 The parameter *opaque* (also called *dab opacity*) is the maximum opacity in the center of the dab.
 The *hardness* describes how the opacity fades out with the distance **d** from the center:
 
-[[Development-Brushlib-geometry-circle.png]]
+[[Brushlib-geometry-circle.png]]
 
-[[Development-Brushlib-geometry-hardness.png]]
+[[Brushlib-geometry-hardness.png]]
 
 The opacity fades out linear (in two segments) with the squared distance from the center. The result looks like this:
 
-[[Development-Brushlib-Dab-shapes-plot.png]]
+[[Brushlib-Dab-shapes-plot.png]]
 
-[[Development-Brushlib-Rendered-dab-whitbg.png]]
+[[Brushlib-Rendered-dab-whitbg.png]]
 
 Note: get\_color() uses the same mask as draw\_dab(). The mask is used to weight the color/alpha of each pixel. However get\_color() does not get a *hardness* as parameter and should use a fixed hardness of 0.5.
 
 For elliptical dabs, the parameters *aspect\_ratio* (range 1.0 to infinity) and *angle* (range 0 to 180, repeating) are used. In the figure below, *aspect\_ratio* is **a**/**r**. Note that the dab can only get smaller than the radius **r**, which can be used to calculate a bounding box.
 
-[[Development-Brushlib-Brushdab-geometry-ellipse.png]]
+[[Brushlib-Brushdab-geometry-ellipse.png]]
 
 Putting it all together results in this pseudocode:
 
