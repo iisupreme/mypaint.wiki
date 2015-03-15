@@ -7,3 +7,9 @@ Welcome to the wiki of [MyPaint](http://mypaint.org/), a free drawing applicatio
 [[Development.png]]  [[Want to contribute?|Development]]
 
 [[Links_and_tutorials.png]]  [[Links]] and [[Tutorials|Artistic Tutorials]]
+
+------------------------------------
+
+This site is being migrated across from the old MediaWiki setup, which will disappear shortly. Please bear with us while we make the necessary adjustments. You can follow this migration's progress on [issue 242](https://github.com/mypaint/mypaint/issues/242) in the MyPaint issue tracker.
+
+In particular, if you're here because you followed a link in an old MyPaint release wanting to download brushpacks, they're on the [[Brush Packages]] page.
