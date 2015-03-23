@@ -54,7 +54,7 @@ comparision).
 
 [[Linear-Light-Scaling.png]]
 
-You can also watch the [linear\_light\_scaling.ogv](http://maxy.homeip.net/misc/linear_light_scaling.ogv) screencast to see the difference.
+You can also watch the [linear\_light\_scaling.ogv](http://maxy.log2.ch/misc/linear_light_scaling.ogv) screencast to see the difference.
 
 ### Consequences
 
