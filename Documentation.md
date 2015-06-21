@@ -1,4 +1,4 @@
-
+- [[Placeholder for the v1.2 User Manual|v1.2 User Manual]]
 - [Quick usage tour](http://mypaint.intilinux.com/?page_id=3)
 - User manuals and tutorials for old releases:
   - [[User Manual for version 0.9|User Manual v0.9.0]] (very old)
